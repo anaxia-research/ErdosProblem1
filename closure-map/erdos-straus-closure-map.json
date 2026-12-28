@@ -1,0 +1,617 @@
+{
+ "title": "CLOSURE MAP \u00b7 A Full Closure Attempt for the Erd\u0151s\u2013Straus Conjecture",
+ "results": {
+  "thm:A": {
+   "depends_on": [
+    "cor:combined",
+    "def:deep",
+    "lem:identity",
+    "lem:limit",
+    "lem:ls",
+    "prop:cert",
+    "prop:cert2",
+    "prop:tilt",
+    "prop:var"
+   ],
+   "cites": []
+  },
+  "thm:B": {
+   "depends_on": [
+    "prop:tilt",
+    "prop:upper"
+   ],
+   "cites": []
+  },
+  "thm:C": {
+   "depends_on": [
+    "w:thm:main"
+   ],
+   "cites": []
+  },
+  "thm:D": {
+   "depends_on": [
+    "s:cor:loglog",
+    "s:thm:uniform"
+   ],
+   "cites": []
+  },
+  "thm:E": {
+   "depends_on": [
+    "s:thm:large"
+   ],
+   "cites": []
+  },
+  "thm:F": {
+   "depends_on": [
+    "s:thm:twochannel"
+   ],
+   "cites": []
+  },
+  "thm:G": {
+   "depends_on": [
+    "k:thm:inverse"
+   ],
+   "cites": []
+  },
+  "thm:H": {
+   "depends_on": [
+    "lad:cor:depth",
+    "lad:thm:sieve"
+   ],
+   "cites": []
+  },
+  "thm:I": {
+   "depends_on": [
+    "lad:thm:comp"
+   ],
+   "cites": []
+  },
+  "w:lem:identity": {
+   "depends_on": [],
+   "cites": []
+  },
+  "prop:full": {
+   "depends_on": [],
+   "cites": []
+  },
+  "w:thm:main": {
+   "depends_on": [],
+   "cites": []
+  },
+  "w:cor:depth": {
+   "depends_on": [],
+   "cites": [
+    "Dah1"
+   ]
+  },
+  "w:lem:factor": {
+   "depends_on": [],
+   "cites": []
+  },
+  "w:lem:k": {
+   "depends_on": [],
+   "cites": []
+  },
+  "w:lem:values": {
+   "depends_on": [],
+   "cites": []
+  },
+  "def:triple": {
+   "depends_on": [],
+   "cites": []
+  },
+  "lem:identity": {
+   "depends_on": [],
+   "cites": []
+  },
+  "lem:forms": {
+   "depends_on": [],
+   "cites": []
+  },
+  "def:corners": {
+   "depends_on": [],
+   "cites": []
+  },
+  "lem:geometry": {
+   "depends_on": [],
+   "cites": []
+  },
+  "prop:distinct": {
+   "depends_on": [
+    "lem:geometry"
+   ],
+   "cites": []
+  },
+  "prop:BC": {
+   "depends_on": [
+    "lem:geometry"
+   ],
+   "cites": []
+  },
+  "cor:nu": {
+   "depends_on": [
+    "prop:BC"
+   ],
+   "cites": []
+  },
+  "def:centre": {
+   "depends_on": [],
+   "cites": []
+  },
+  "lem:centre": {
+   "depends_on": [],
+   "cites": []
+  },
+  "prop:centre": {
+   "depends_on": [
+    "lem:centre",
+    "lem:geometry",
+    "prop:distinct"
+   ],
+   "cites": []
+  },
+  "prop:centreC": {
+   "depends_on": [
+    "lem:centre"
+   ],
+   "cites": []
+  },
+  "cor:nuprime": {
+   "depends_on": [
+    "prop:centre",
+    "prop:centreC"
+   ],
+   "cites": []
+  },
+  "lem:mean": {
+   "depends_on": [],
+   "cites": []
+  },
+  "prop:primes": {
+   "depends_on": [
+    "lem:mean"
+   ],
+   "cites": [
+    "Bom",
+    "Dav",
+    "MV"
+   ]
+  },
+  "cor:density": {
+   "depends_on": [
+    "cor:nu",
+    "prop:BC",
+    "prop:distinct",
+    "prop:primes"
+   ],
+   "cites": []
+  },
+  "thm:maynard": {
+   "depends_on": [],
+   "cites": [
+    "May"
+   ]
+  },
+  "def:rule": {
+   "depends_on": [],
+   "cites": []
+  },
+  "lem:chain": {
+   "depends_on": [],
+   "cites": []
+  },
+  "lem:density": {
+   "depends_on": [],
+   "cites": []
+  },
+  "def:pieces": {
+   "depends_on": [],
+   "cites": []
+  },
+  "lem:pieces": {
+   "depends_on": [],
+   "cites": []
+  },
+  "prop:strips": {
+   "depends_on": [
+    "def:pieces",
+    "lem:chain",
+    "lem:density",
+    "prop:primes",
+    "thm:maynard"
+   ],
+   "cites": []
+  },
+  "thm:maynard2": {
+   "depends_on": [],
+   "cites": [
+    "May2"
+   ]
+  },
+  "def:factorable": {
+   "depends_on": [],
+   "cites": []
+  },
+  "lem:margin": {
+   "depends_on": [],
+   "cites": []
+  },
+  "lem:tenth": {
+   "depends_on": [],
+   "cites": []
+  },
+  "def:deep": {
+   "depends_on": [],
+   "cites": []
+  },
+  "lem:deeppieces": {
+   "depends_on": [
+    "def:pieces"
+   ],
+   "cites": []
+  },
+  "prop:deep": {
+   "depends_on": [
+    "def:deep",
+    "lem:boxes",
+    "lem:densityF",
+    "prop:strips",
+    "thm:maynard2"
+   ],
+   "cites": []
+  },
+  "lem:deeplimit": {
+   "depends_on": [
+    "lem:stable"
+   ],
+   "cites": []
+  },
+  "cor:combined": {
+   "depends_on": [
+    "cor:nu",
+    "cor:nuprime",
+    "lem:centre",
+    "lem:deeppieces",
+    "lem:geometry",
+    "lem:pieces",
+    "prop:centre",
+    "prop:centreC",
+    "prop:deep",
+    "prop:distinct",
+    "prop:primes",
+    "prop:strips"
+   ],
+   "cites": []
+  },
+  "lem:limit": {
+   "depends_on": [
+    "lem:deeplimit"
+   ],
+   "cites": []
+  },
+  "lem:ls": {
+   "depends_on": [],
+   "cites": [
+    "MV",
+    "Mon"
+   ]
+  },
+  "prop:tilt": {
+   "depends_on": [],
+   "cites": [
+    "Ran"
+   ]
+  },
+  "prop:upper": {
+   "depends_on": [
+    "prop:primes"
+   ],
+   "cites": []
+  },
+  "prop:var": {
+   "depends_on": [],
+   "cites": []
+  },
+  "prop:cert": {
+   "depends_on": [],
+   "cites": []
+  },
+  "prop:cert2": {
+   "depends_on": [
+    "prop:cert"
+   ],
+   "cites": []
+  },
+  "s:thm:uniform": {
+   "depends_on": [],
+   "cites": []
+  },
+  "s:cor:loglog": {
+   "depends_on": [],
+   "cites": []
+  },
+  "s:thm:large": {
+   "depends_on": [],
+   "cites": []
+  },
+  "s:lem:identity": {
+   "depends_on": [],
+   "cites": []
+  },
+  "s:lem:rules": {
+   "depends_on": [],
+   "cites": []
+  },
+  "s:lem:classes": {
+   "depends_on": [
+    "s:lem:rules"
+   ],
+   "cites": []
+  },
+  "s:lem:kappa": {
+   "depends_on": [],
+   "cites": []
+  },
+  "s:lem:selberg": {
+   "depends_on": [],
+   "cites": []
+  },
+  "s:lem:totient-three": {
+   "depends_on": [],
+   "cites": []
+  },
+  "s:lem:totient-even": {
+   "depends_on": [],
+   "cites": []
+  },
+  "s:lem:short-block-mass": {
+   "depends_on": [
+    "s:lem:totient-even",
+    "s:lem:totient-three"
+   ],
+   "cites": []
+  },
+  "s:prop:sharper-L": {
+   "depends_on": [
+    "s:lem:short-block-mass"
+   ],
+   "cites": []
+  },
+  "s:prop:30241": {
+   "depends_on": [
+    "s:lem:identity"
+   ],
+   "cites": []
+  },
+  "s:thm:twochannel": {
+   "depends_on": [],
+   "cites": []
+  },
+  "k:lem:basic": {
+   "depends_on": [],
+   "cites": []
+  },
+  "k:thm:criterion": {
+   "depends_on": [
+    "k:lem:basic"
+   ],
+   "cites": [
+    "Bra"
+   ]
+  },
+  "k:cor:xsquare": {
+   "depends_on": [],
+   "cites": []
+  },
+  "k:eq:product": {
+   "depends_on": [],
+   "cites": []
+  },
+  "k:prop:ratio": {
+   "depends_on": [
+    "k:cor:xsquare"
+   ],
+   "cites": []
+  },
+  "k:lem:reciprocity": {
+   "depends_on": [],
+   "cites": [
+    "IR"
+   ]
+  },
+  "k:thm:quadratic": {
+   "depends_on": [
+    "k:lem:reciprocity",
+    "k:prop:ratio"
+   ],
+   "cites": []
+  },
+  "k:prop:subgroup": {
+   "depends_on": [],
+   "cites": []
+  },
+  "k:cor:three": {
+   "depends_on": [
+    "k:thm:quadratic"
+   ],
+   "cites": []
+  },
+  "k:thm:kneser": {
+   "depends_on": [],
+   "cites": [
+    "Kne",
+    "TV"
+   ]
+  },
+  "k:lem:ksets": {
+   "depends_on": [
+    "k:thm:kneser"
+   ],
+   "cites": []
+  },
+  "k:thm:inverse": {
+   "depends_on": [
+    "k:eq:product",
+    "k:lem:ksets",
+    "k:prop:ratio"
+   ],
+   "cites": []
+  },
+  "k:thm:primepower": {
+   "depends_on": [
+    "k:thm:inverse"
+   ],
+   "cites": []
+  },
+  "k:cor:count": {
+   "depends_on": [
+    "k:lem:reciprocity",
+    "k:thm:primepower"
+   ],
+   "cites": []
+  },
+  "k:thm:m7": {
+   "depends_on": [],
+   "cites": []
+  },
+  "k:thm:m11": {
+   "depends_on": [
+    "k:thm:primepower",
+    "k:thm:quadratic"
+   ],
+   "cites": []
+  },
+  "k:conj:dickson": {
+   "depends_on": [],
+   "cites": [
+    "Dic"
+   ]
+  },
+  "k:thm:dickson": {
+   "depends_on": [
+    "k:conj:dickson",
+    "k:lem:reciprocity",
+    "k:thm:quadratic"
+   ],
+   "cites": []
+  },
+  "lad:def:adm": {
+   "depends_on": [],
+   "cites": []
+  },
+  "lad:lem:adm": {
+   "depends_on": [
+    "k:lem:basic",
+    "k:prop:ratio"
+   ],
+   "cites": []
+  },
+  "lad:prop:alpha": {
+   "depends_on": [],
+   "cites": []
+  },
+  "lad:thm:sieve": {
+   "depends_on": [
+    "lad:lem:adm",
+    "lad:prop:alpha"
+   ],
+   "cites": [
+    "Dav",
+    "HR"
+   ]
+  },
+  "lad:cor:depth": {
+   "depends_on": [
+    "lad:thm:sieve"
+   ],
+   "cites": []
+  },
+  "lad:thm:comp": {
+   "depends_on": [],
+   "cites": []
+  },
+  "lem:mono": {
+   "depends_on": [],
+   "cites": []
+  },
+  "lem:boxes": {
+   "depends_on": [
+    "def:factorable"
+   ],
+   "cites": []
+  },
+  "lem:stable": {
+   "depends_on": [
+    "def:deep"
+   ],
+   "cites": []
+  },
+  "lem:densityF": {
+   "depends_on": [
+    "lem:density"
+   ],
+   "cites": []
+  },
+  "lem:relax": {
+   "depends_on": [],
+   "cites": []
+  },
+  "cl:thm:closure": {
+   "depends_on": [
+    "k:cor:count",
+    "k:thm:criterion",
+    "lad:lem:adm",
+    "lad:thm:sieve",
+    "thm:A",
+    "thm:G"
+   ],
+   "cites": [
+    "MD",
+    "Mor",
+    "Sal"
+   ]
+  }
+ },
+ "trunk": [
+  "cl:thm:closure",
+  "lad:thm:sieve",
+  "lad:lem:adm",
+  "k:prop:ratio",
+  "k:cor:xsquare"
+ ],
+ "closure_points": {
+  "cl:thm:closure": "Closure theorem",
+  "thm:A": "Exceptional set: c\u2081 > 0.6931",
+  "thm:B": "Bombieri\u2013Vinogradov limit c\u2080 = 0.66079",
+  "thm:C": "Type II sieve sum W(J)",
+  "thm:D": "Type I sources at fixed depth",
+  "thm:E": "Square-root search depth",
+  "thm:F": "Two-channel completeness",
+  "thm:G": "Kneser inverse theorem",
+  "thm:H": "Ladder sieve: X(log X)^(\u22121\u2212|L|/2)",
+  "thm:I": "Ladder below 2.01\u00b710^11: m(n) \u2264 111",
+  "lad:prop:alpha": "Local exponent 1/2 per rung",
+  "lad:lem:adm": "Admissible residue sets",
+  "lad:cor:depth": "Every finite stretch of the ladder",
+  "k:thm:dickson": "Bounded rungs fail, granting Dickson",
+  "k:thm:m7": "Complete description, m = 7",
+  "k:thm:m11": "Complete description, m = 11",
+  "k:thm:quadratic": "Quadratic obstruction",
+  "k:prop:ratio": "Ratio criterion",
+  "k:thm:primepower": "Prime-power moduli",
+  "k:cor:count": "Non-residue thresholds",
+  "prop:cert": "Certified bound for J",
+  "prop:cert2": "Certified bound for K",
+  "thm:maynard2": "Maynard's theorem, uniform form",
+  "prop:tilt": "Rankin tilt",
+  "prop:centre": "The centre: distinct classes",
+  "prop:BC": "Corners B and C",
+  "lem:chain": "Divisor chain",
+  "s:prop:30241": "The cutoff failure 30241",
+  "w:cor:depth": "Dahan's constants improved",
+  "lem:identity": "The Type II identity"
+ },
+ "conditional": [
+  "k:thm:dickson"
+ ]
+}

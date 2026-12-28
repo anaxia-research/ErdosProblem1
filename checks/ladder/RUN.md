@@ -1,0 +1,62 @@
+# Ladder run: every prime in the classes 1, 121, 169, 289, 361, 529 (mod 840) below 2.01e11
+
+Program: checks/ladder/ladder.c. Each range line gives the number of primes, the largest m(n) in the range and where it occurs, and the number of failed solution checks.
+
+```
+RANGE 2 1000000000 primes=1587562 maxm=107 at 8803369 verify_fail=0
+RANGE 1000000000 11000000000 primes=13981557 maxm=83 at 2188875529 verify_fail=0
+RANGE 11000000000 21000000000 primes=13307547 maxm=95 at 18483104929 verify_fail=0
+RANGE 21000000000 31000000000 primes=13034984 maxm=95 at 23350858129 verify_fail=0
+RANGE 31000000000 41000000000 primes=12858503 maxm=95 at 35726487889 verify_fail=0
+RANGE 41000000000 51000000000 primes=12726923 maxm=103 at 45195081409 verify_fail=0
+RANGE 51000000000 61000000000 primes=12626084 maxm=95 at 51712752961 verify_fail=0
+RANGE 61000000000 71000000000 primes=12543442 maxm=95 at 65157870649 verify_fail=0
+RANGE 71000000000 81000000000 primes=12471615 maxm=83 at 74158151929 verify_fail=0
+RANGE 81000000000 91000000000 primes=12409811 maxm=83 at 82480370281 verify_fail=0
+RANGE 91000000000 101000000000 primes=12355147 maxm=99 at 92159707201 verify_fail=0
+RANGE 101000000000 111000000000 primes=12306606 maxm=83 at 101823256441 verify_fail=0
+RANGE 111000000000 121000000000 primes=12267886 maxm=111 at 119945383009 verify_fail=0
+RANGE 121000000000 131000000000 primes=12226898 maxm=95 at 121066453369 verify_fail=0
+RANGE 131000000000 141000000000 primes=12188833 maxm=87 at 138553481089 verify_fail=0
+RANGE 141000000000 151000000000 primes=12157153 maxm=87 at 142567808881 verify_fail=0
+RANGE 151000000000 161000000000 primes=12122573 maxm=79 at 158231653969 verify_fail=0
+RANGE 161000000000 171000000000 primes=12099057 maxm=107 at 170230867921 verify_fail=0
+RANGE 171000000000 181000000000 primes=12069858 maxm=87 at 171511997281 verify_fail=0
+RANGE 181000000000 191000000000 primes=12042025 maxm=91 at 181063247401 verify_fail=0
+RANGE 191000000000 201000000000 primes=12018071 maxm=87 at 200863606441 verify_fail=0
+```
+
+## m(n), all ranges together
+
+| m(n) | primes |
+|---|---|
+| 3 | 138342880 |
+| 7 | 61119154 |
+| 11 | 37120280 |
+| 15 | 7522951 |
+| 19 | 4531850 |
+| 23 | 1949120 |
+| 27 | 341044 |
+| 31 | 342773 |
+| 35 | 54315 |
+| 39 | 43630 |
+| 43 | 12000 |
+| 47 | 14696 |
+| 51 | 2500 |
+| 55 | 2240 |
+| 59 | 1532 |
+| 63 | 474 |
+| 67 | 160 |
+| 71 | 341 |
+| 75 | 47 |
+| 79 | 80 |
+| 83 | 35 |
+| 87 | 18 |
+| 91 | 4 |
+| 95 | 6 |
+| 99 | 1 |
+| 103 | 1 |
+| 107 | 2 |
+| 111 | 1 |
+
+Total: 251402135 primes.

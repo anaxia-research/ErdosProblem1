@@ -1,29 +1,53 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "Erdős–Straus equation: an explicit exponent for the exceptional set and the Type II sieve sum"
+title: "A Full Closure Attempt for the Erdős–Straus Conjecture"
 type: software
 authors:
   - family-names: Bhattacharjee
     given-names: Deep
     orcid: "https://orcid.org/0000-0003-0466-750X"
-    affiliation: "Formerly, Electro-Gravitational Space Propulsion Laboratory (EGSPL), Bhubaneswar, Odisha 751030, India; Formerly, University of Calcutta (Heramba Chandra College), 23/49 Gariahat Road, Golpark, Kolkata 700029, West Bengal, India"
+    affiliation: "Formerly, Electro-Gravitational Space Propulsion Laboratory (EGSPL), Bhubaneswar, Odisha 751030, India; Formerly, University of Calcutta (Heramba Chandra College), Kolkata, India"
     email: d.bhattacharjee@erl-forschung.de
+  - family-names: Romanov
+    given-names: Tristan
+    affiliation: "Independent Researcher, San Francisco, CA, USA"
+    email: romanov360@gmail.com
   - family-names: Bhattacharya
     given-names: Ushashi
     orcid: "https://orcid.org/0009-0002-2254-3914"
     affiliation: "Formerly, National Taiwan University, Taipei 106319, Taiwan"
     email: rai.bhattacharya.in@gmail.com
-version: 4.0.1
-date-released: 2026-10-29
+  - family-names: Lockwood
+    given-names: James Montgomery
+    affiliation: "Independent Researcher, San Antonio, TX, USA"
+    email: spectralityworkinggroup@gmail.com
+  - family-names: Samal
+    given-names: Priyanka
+    orcid: "https://orcid.org/0000-0002-2343-9169"
+    affiliation: "Researcher in Theoretical Physics, Odisha, India"
+    email: priyankasamal9437@gmail.com
+  - family-names: Singha Roy
+    given-names: Sanjeevan
+    orcid: "https://orcid.org/0000-0002-6148-1421"
+    affiliation: "Formerly, Birla Institute of Technology, Mesra, Ranchi, Jharkhand, India"
+    email: sanjeevan9905@gmail.com
+  - family-names: Demetriades
+    given-names: Catherine
+    affiliation: "Physicist, CERN, Geneva, Switzerland; Physicist and Founder, CXAI Technology (Autizmo), Cyprus"
+    email: dr.catinthelab@gmail.com
+  - family-names: Nandi
+    given-names: Pallab
+    orcid: "https://orcid.org/0009-0002-4221-339X"
+    affiliation: "Formerly, Indian Institute of Science Education and Research Kolkata, India"
+    email: pallabnandi995@gmail.com
+  - family-names: Bhattacharya
+    given-names: Shounak
+    affiliation: "Asian College of Teachers, Kolkata, India"
+    email: shounakbhattacharyab@gmail.com
+version: 5.0.0
+date-released: 2026-12-29
 license: MIT
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.23770866"
-    description: "Version 4.0.1"
-  - type: doi
-    value: "10.5281/zenodo.23480292"
-    description: "All versions"
-repository-code: "https://github.com/creelie/ErdosProblem1"
+repository-code: "https://github.com/anaxia-research/ErdosProblem1"
 keywords:
   - Erdős–Straus conjecture
   - Egyptian fractions
@@ -33,19 +57,12 @@ keywords:
   - exceptional set
   - Lean 4
 abstract: >-
-  We prove that the integers up to N for which the Erdős–Straus equation has
-  no solution number at most N exp(-(c1 - eps)(log N)^(2/3)) with an explicit
-  constant c1 > 0.6931, proved by computations in which every rounding is
-  directed against the bound (c1 >= 0.66571 in closed form, c1 = 0.7015 by a
-  Monte Carlo simulation). The residue classes from the three corners of the
-  triangle of factorisations give exactly c0 = 9/(2^(8/3) pi^(2/3)) =
-  0.6607..., the best constant the large sieve gives with them; the gain comes
-  from classes of the centre, counted with Maynard's two theorems on primes in
-  progressions to large moduli, the second of which reaches moduli up to the
-  three-fifths power of each prime. We also find the full asymptotic
-  expansion, with a power-saving error term, of the weighted count of search
-  pairs that controls a recent sieve bound for the equation; its first two
-  terms were found earlier by Liu.
+  For 4/n = 1/x + 1/y + 1/z we prove that at most N exp(-(c1 - eps)(log N)^(2/3))
+  integers n <= N have no solution, with c1 > 0.6931. On the ladder of first
+  denominators x = (n + m)/4, the primes failing K prescribed rungs number
+  O(X (log X)^(-1-K/2)), the rate 1/2 per rung being exactly the quadratic
+  obstruction, and the ladder is computed for every prime in the six Mordell
+  classes. A closure theorem joins these bounds to the verification up to 10^18.
 references:
   - type: article
     title: "Sieve dimension and search depth for the Erdős–Straus conjecture, n ≡ 1 (mod 24)"

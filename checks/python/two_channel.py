@@ -67,7 +67,7 @@ def main():
         "exact_sorting_count_cases": check_sorting_bound(),
         "stronger_sieve_proof": "Analytic proof in sharper-large-sieve.tex",
     }
-    path = Path(__file__).resolve().parents[2] / "source-search" / "two-channel-checks.json"
+    path = Path(__file__).resolve().parents[2] / "checks" / "source-search" / "two-channel-checks.json"
     path.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report, indent=2))
 
