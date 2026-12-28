@@ -4,6 +4,8 @@
 
 \* Corresponding authors: Deep Bhattacharjee (d.bhattacharjee@erl-forschung.de) and Tristan Romanov (romanov360@gmail.com).
 
+Paper: [alphaXiv](https://www.alphaxiv.org/abs/2612.full-closure-attempt-erdos-straus-conjecture) · DOI [10.83249/zps9-4d36](https://doi.org/10.83249/zps9-4d36)
+
 The Erdős–Straus conjecture says that 4/n = 1/x + 1/y + 1/z has a solution in positive integers for every n ≥ 2. This repository holds the Lean formalisation, the programs and the closure map of the paper. It holds no paper source and no PDF.
 
 ## Closure map
@@ -25,7 +27,7 @@ Let E(N) be the set of n ≤ N for which the equation has no solution.
 | Theorem C | W(J) = κ((log J + γ + T)² + M) + O(J^(−1/2) log J) for the two-parameter Type II sieve sum, κ = 9/(2π²) |
 | Theorems D–F | Type I source searches: fixed and logarithmic depth, square-root depth with every saving constant below 0.8049, and an exact two-channel completion |
 | Theorem G | a failing first denominator x has its prime factors confined by Kneser's theorem: the stabiliser H of the ratio set omits −1 and the weighted count of prime factors outside H is at most [G : H] − 2 − δ |
-| Theorem H (ladder sieve) | the primes n ≤ X, n ≡ 1 (mod 4), that pass none of a finite set L of rungs m number ≪ X (log X)^(−1−\|L\|/2); the exponent ½ per rung is attained exactly at the quadratic obstruction |
+| Theorem H (ladder sieve) | the primes n ≤ X, n ≡ 1 (mod 4), that pass none of a finite set L of rungs m number ≪ X (log X)^(−1−\|L\|/2); the exponent ½ per rung is attained wherever a real character ψ with ψ(−1) = −1 has ψ(r) = 1, in particular at the quadratic obstruction |
 | Theorem I (computation) | every prime n < 2.01·10¹¹ in the six classes 1, 121, 169, 289, 361, 529 (mod 840) has m(n) ≤ 111, with equality only at n = 119,945,383,009 (251,402,135 primes) |
 | Closure theorem | every prime factor of an exception exceeds 10¹⁸ and lies in the six classes; exceptions are sparse (Theorem A); a prime exception passes no rung, so its residue sets are admissible at every rung. The conjecture is equivalent to: every prime n > 10¹⁸ in the six classes passes some rung m ≤ 2n |
 
