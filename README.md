@@ -1,85 +1,61 @@
-# Erdős–Straus source searches and sieve estimates
+# A Full Closure Attempt for the Erdős–Straus Conjecture
 
-Repository research by Deep Bhattacharjee (corresponding author, [ORCID 0000-0003-0466-750X](https://orcid.org/0000-0003-0466-750X)), Tristan Romanov, and Ushashi Bhattacharya ([ORCID 0009-0002-2254-3914](https://orcid.org/0009-0002-2254-3914)). The source-search paper below credits all three authors. The two earlier papers have their original two-author bylines.
+**Deep Bhattacharjee**\* ([ORCID 0000-0003-0466-750X](https://orcid.org/0000-0003-0466-750X)), **Tristan Romanov**\*, Ushashi Bhattacharya ([ORCID 0009-0002-2254-3914](https://orcid.org/0009-0002-2254-3914)), James Montgomery Lockwood, Priyanka Samal ([ORCID 0000-0002-2343-9169](https://orcid.org/0000-0002-2343-9169)), Sanjeevan Singha Roy ([ORCID 0000-0002-6148-1421](https://orcid.org/0000-0002-6148-1421)), Catherine Demetriades, Pallab Nandi ([ORCID 0009-0002-4221-339X](https://orcid.org/0009-0002-4221-339X)), Shounak Bhattacharya
 
-Contact: d.bhattacharjee@erl-forschung.de (corresponding), itsdeep@live.com; for questions about this repository, egspl@proton.me (GitHub [creelie](https://github.com/creelie)).
+\* Corresponding authors: Deep Bhattacharjee (d.bhattacharjee@erl-forschung.de) and Tristan Romanov (romanov360@gmail.com).
 
-The Erdős–Straus conjecture says that 4/n = 1/x + 1/y + 1/z has a solution in positive integers for every n ≥ 2. The conjecture remains open.
+Paper: [alphaXiv](https://www.alphaxiv.org/abs/2612.full-closure-attempt-erdos-straus-conjecture) · DOI [10.83249/zps9-4d36](https://doi.org/10.83249/zps9-4d36)
 
-The [AMS source-search paper](source-search/main.pdf) strengthens the growing-depth density estimate to every saving constant below 0.804900912498 and gives a complete complementary search within the specified Type I family. The prime 30241 has its first working source at 161, beyond the single square-root cutoff of 86; the auxiliary search captures it at 47. [Email attachment, LaTeX and reproducible checks](source-search/README.md)
+The Erdős–Straus conjecture says that 4/n = 1/x + 1/y + 1/z has a solution in positive integers for every n ≥ 2. This repository holds the Lean formalisation, the programs and the closure map of the paper. It holds no paper source and no PDF.
 
-| Paper | PDF |
+## Closure map
+
+![Closure map](closure-map/erdos-straus-closure-map.png)
+
+[Closure map (PNG)](closure-map/erdos-straus-closure-map.png) · [dependency graph (JSON)](closure-map/erdos-straus-closure-map.json)
+
+Every labelled result of the paper is a node, and a branch joins a result to each result its statement or proof refers to. The trunk runs from the closure theorem through the ladder sieve, the admissible residue sets and the ratio criterion down to the divisor criterion. The bottom row holds the cited external results. One closure point, the theorem that bounded rungs do not suffice, assumes Dickson's conjecture and is drawn in cyan; every other closure point assumes no named condition.
+
+## Results
+
+Let E(N) be the set of n ≤ N for which the equation has no solution.
+
+| | Statement |
 |---|---|
-| Stronger sieve bounds and complete Type I source searches for the Erdős–Straus equation — Deep Bhattacharjee, Tristan Romanov, Ushashi Bhattacharya | [PDF](source-search/main.pdf) · [Email-ready TeX archive](source-search/erdosmdpitex.zip) |
-| An explicit exponent for the exceptional set of the Erdős–Straus equation | [`preprintErdosStrausExceptionalSet/ErdosStrausExceptionalSet.pdf`](preprintErdosStrausExceptionalSet/ErdosStrausExceptionalSet.pdf) |
-| A power-saving asymptotic for the two-parameter Type II sieve sum of the Erdős–Straus equation | [`preprintErdosStrausSieveConstant/ErdosStrausSieveConstant.pdf`](preprintErdosStrausSieveConstant/ErdosStrausSieveConstant.pdf) |
+| Theorem A | \|E(N)\| ≤ N exp(−(c₁ − ε)(log N)^(2/3)) for all large N, with c₁ > 0.6931 (in closed form c₁ ≥ 0.66571) |
+| Theorem B | the classes reached by the Bombieri–Vinogradov theorem give exactly c₀ = 9/(2^(8/3) π^(2/3)) = 0.66079 |
+| Theorem C | W(J) = κ((log J + γ + T)² + M) + O(J^(−1/2) log J) for the two-parameter Type II sieve sum, κ = 9/(2π²) |
+| Theorems D–F | Type I source searches: fixed and logarithmic depth, square-root depth with every saving constant below 0.8049, and an exact two-channel completion |
+| Theorem G | a failing first denominator x has its prime factors confined by Kneser's theorem: the stabiliser H of the ratio set omits −1 and the weighted count of prime factors outside H is at most [G : H] − 2 − δ |
+| Theorem H (ladder sieve) | the primes n ≤ X, n ≡ 1 (mod 4), that pass none of a finite set L of rungs m number ≪ X (log X)^(−1−\|L\|/2); the exponent ½ per rung is attained wherever a real character ψ with ψ(−1) = −1 has ψ(r) = 1, in particular at the quadratic obstruction |
+| Theorem I (computation) | every prime n < 2.01·10¹¹ in the six classes 1, 121, 169, 289, 361, 529 (mod 840) has m(n) ≤ 111, with equality only at n = 119,945,383,009 (251,402,135 primes) |
+| Closure theorem | every prime factor of an exception exceeds 10¹⁸ and lies in the six classes; exceptions are sparse (Theorem A); a prime exception passes no rung, so its residue sets are admissible at every rung. The conjecture is equivalent to: every prime n > 10¹⁸ in the six classes passes some rung m ≤ 2n |
 
-## An explicit exponent for the exceptional set
-
-Let E(N) be the set of n ≤ N for which the equation has no solution. Vaughan proved in 1970 that |E(N)| ≪ N exp(−c (log N)^{2/3}) for some c > 0, and his argument gives no value of c. For the primes in E(N), which all satisfy n ≡ 1 (mod 24), Dahan's sieve ([arXiv:2608.24035](https://arxiv.org/abs/2608.24035)) gives c = 0.065, and c = 0.0943 with the constant 9/(2π²) of its sieve sum found by Liu.
-
-For the same primes T. Newton studies the exact divisor tests attached to a prescribed first denominator: his finite menu of Type II congruences covers 25651/26496 of their reduced residue classes. His families are classes to fixed moduli, so they leave the exponent unchanged; the paper here sieves with classes to moduli that grow with N.
-
-**Theorem A.** For every ε > 0 and all large N,
-
-|E(N)| ≤ N exp(−(c₁ − ε)(log N)^{2/3}),  c₁ = (3/2) ((9/(8π²)) (40/49 − 6𝒥 + 6𝒦))^{1/3},
-
-where 𝒥 is an explicit double integral and 𝒦 the measure of the factorable pairs of the deep strips (Section 7 of the paper). Moreover 0 ≤ 𝒥 < 0.000335 and 𝒦 > 0.00859, so that c₁ > 0.6931, and in closed form 𝒥 ≤ 533/64680 and 𝒦 ≥ 0, so that
-
-c₁ ≥ (286983/(98560 π²))^{1/3} = 0.6657102497…
-
-Numerically 𝒥 = 0.0003, and a Monte Carlo simulation gives 𝒦 ≈ 0.0138 and c₁ ≈ 0.7015. The bound 𝒥 < 0.000335 is proved by `checks/c/certify_J.c`, which bounds the integral cell by cell with every rounding directed upward, and the bound 𝒦 > 0.00859 by `checks/c/certify_K.c`, which bounds the density of the factorable pairs from below on 47 cells of depth with every rounding directed against the bound; `checks/python/sum_K.py` adds up the cells in exact rational arithmetic.
-
-**Theorem B.** With the residue classes from the factorisations (p + 1)/4 = uaα in which one product of two of the three factors is at most √p, the large sieve gives no better exponent than c₀ = 9/(2^{8/3} π^{2/3}) = 0.6607886973…
-
-The factorisations (p + 1)/4 = uaα fill a triangle. Its three corners, where one product of two variables is at most √p, give the classes that the Bombieri–Vinogradov theorem can count; each corner has a normal form of the class (u/a, 4u²α or (4a²α)⁻¹) that separates its classes, and the corners alone give exactly c₀ (Theorem B). The gain to c₁ comes from the centre of the triangle, where u, a and α are all below √P. Its classes are distinct and agree with no class of the corner A, and with B or C only along one explicit family whose contribution converges. Three strips of the centre along the corners, of depth 1/42, are counted with Maynard's theorem on primes in progressions to large moduli (Mem. AMS 306 (2025), no. 1542), using a rule that finds a divisor of the modulus in Maynard's range; 𝒥 measures the pairs where the rule fails. With every triple of the strips the constant would be 0.6797. Behind the strips, from depth 1/42 to depth 1/10, Maynard's second theorem (primes in progressions to moduli up to p^{3/5}, Mem. AMS 306 (2025), no. 1543) counts the pairs whose modulus splits into three factors of suitable sizes; the large prime factors are placed in three groups and the small ones fill two of them to prescribed sizes. No splitting exists beyond depth 1/10, which is the level p^{3/5}. These deep strips add 6𝒦 to the share and take c₁ past 0.6797. With the whole centre (which needs the Elliott–Halberstam conjecture) the constant would be 0.7273.
-
-The construction was selected by the engine Anaxia of the BLLM project in three runs: with version 3.0.5 the corners among 128 constructions and the strips among 37, and with version 3.1.0 the splitting of the moduli in the deep strips among 15; the records are in `engine/`.
-
-## The Type II sieve sum
-
-B. Dahan ([arXiv:2608.24035](https://arxiv.org/abs/2608.24035)) bounds the primes n ≡ 1 (mod 24) whose Type II solutions are not found by a search of depth J through a sieve governed by
-
-W(J) = Σ_{u, a ≤ J, gcd(u, a) = 1} 1/φ(4ua),
-
-proved W(J) ≥ (3/(2π²) + o(1)) (log J)², and asked for W(J) ≥ (0.45 + o(1)) (log J)².
-
-**Theorem.** W(J) = κ((log J + γ + T)² + M) + O(J^{-1/2} log J), with κ = 9/(2π²) = 0.4559453…, T = 0.3131549610… and M = −1.0429405079…, both given by explicit sums over primes.
-
-The first two terms, κ(log J)² and 2κ(γ + T) log J with an error O(1), were found earlier by Z. Liu, who also derived the exponent 0.0943 for Dahan's bound. The theorem adds the constant term κ((γ + T)² + M) = −0.1140687011… and the error O(J^{-1/2} log J).
+Here the rung m ≡ 3 (mod 4) of a prime n ≡ 1 (mod 4) is the first denominator x = (n + m)/4; it is passed when −1 or −n lies in the ratio set R(x) = {u/v mod m : uv | x, gcd(u, v) = 1}, and m(n) is the least passed rung.
 
 ## Contents
 
 | Path | Content |
 |---|---|
-| `exceptional/paper/` | LaTeX source of the exceptional-set paper (REVTeX) and its eight figures as PNG |
-| `paper/` | LaTeX source of the sieve-sum paper (amsart) and its three figures as PNG |
-| `preprintErdosStrausExceptionalSet/`, `preprintErdosStrausSieveConstant/` | the two papers as PDF |
-| `dist/` | for each paper the PDF, the LaTeX source zip and the arXiv tarball |
-| `lean/` | Lean 4 and Mathlib, 59 theorems in `Axioms.lean`: the factorisation of φ(4ua), the local factors, the value 9/π², the Type II identity, the normal forms of the three corners, the identities and inequalities of the six-parameter family, the optimisation of the large sieve, c₀³ = 729/(256π²); the Farey bound and the parametrisation of the coincidences of the centre, the family of coincidences with the primes 531359 and 1442783; the range of Maynard's theorem, the divisor chain, the area of the strips and the share 40/49; the closed-form steps of the certified bound for 𝒥 and the inequality c₁ > 0.67916; for the deep strips the bound 5s < 3 behind the depth 1/10, the monotonicity of Maynard's conditions, the areas 3/98 and 88/3675, the share 24/25 and the inequality c₁ > 0.6931 |
-| `checks/` | C, C++, Python and Julia programs: W(J) to J = 20000; the corners and the centre over the 332,398 primes p ≡ 3 (mod 4) below 10⁷; the six-parameter family against all coincidences with (p + 1)/4 ≤ 4000; the mean values to X = 2·10⁶; the two bounds of the large sieve to T = 10¹⁵; the level of the distinctness argument to 10⁶; the divisor chain in 128,000,000 cases; the integral 𝒥 by quadrature (Python) and by the midpoint rule (Julia); a certified upper bound for 𝒥 in directed rounding (C, `certify_J.c`, with its cell-by-cell output `certify_J.out`); for the deep strips the Monte Carlo simulation `deep_mc.c` with a larger-sample check (`deep_mc_check.sh`, `deep_mc_check.txt`), the certified lower bound for 𝒦 (C, `certify_K.c`, output `certify_K.out`) and its exact sum (Python, `sum_K.py`) |
-| `engine/` | the three Anaxia runs (`anaxia_regions.json` for the corners, `anaxia_centre.json` for the strips, `anaxia_deep.json` for the deep strips), the scripts that reproduce them and the comparison of a fresh run with each record |
+| `lean/` | Lean 4 and Mathlib, 59 theorems for the exceptional set and the Type II sieve sum; `Axioms.lean` prints the axioms of each (propext, Classical.choice, Quot.sound only) |
+| `first-denominators/` | Lean 4 formalisation of the first denominators (79 theorems, Kneser's theorem vendored from the Bakšys–Dillies formalisation, Apache 2.0) and the C and Julia checks of the ratio criterion and of the descriptions for m = 7 and m = 11 |
+| `checks/` | C, C++, Python and Julia programs for the exceptional set (certified bounds for 𝒥 and 𝒦, Monte Carlo, the corners and the centre), the Type II sieve sum, the Type I source searches (`checks/source-search/` holds their reports), and the ladder (`checks/ladder/`) |
+| `checks/ladder/` | `ladder.c`, which computes m(n) for every prime in the six classes in a range and checks every solution it finds (exact integrality, and the identity 4xyz = n(xy + xz + yz) modulo two primes near 2⁶¹), with the summary of the run to 2.01·10¹¹ (`RUN.md`) |
+| `closure-map/` | the closure map of the paper and its dependency graph |
+| `engine/` | the three Anaxia runs that selected the corners, the strips and the deep strips, with the scripts that reproduce them |
 | `figures/` | the scripts that draw the figures |
 | `scripts/run_all.sh` | builds the Lean project, checks the axioms, runs the programs and the engine reproduction |
-| `scripts/build_paper.sh` | builds both papers and the release files |
-| `MasterErdosStrausExceptionalSet_masterzipfinal2.zip`, `MasterErdosStrausSieveConstant_masterzipfinal2.zip` | every file of the repository with the files of each paper |
 
-Every Lean theorem depends at most on the axioms propext, Classical.choice and Quot.sound, with no `sorry`. The analytic estimates of the proofs are not formalised.
+## Reproducing the ladder
 
-To rerun everything: `bash scripts/run_all.sh` (Lean through elan; the engine step installs Anaxia from [creelie/eBLLM](https://github.com/creelie/eBLLM) at tag v3.0.5 in a virtual environment).
+~~~sh
+gcc -O2 -o ladder checks/ladder/ladder.c -lm
+./ladder 2 1000000000          # m(n) <= 107 below 10^9, record at 8803369
+./ladder 1000000000 11000000000
+~~~
 
-## Version history
-
-
-| Version | Content |
-|---|---|
-| 4.0.1 | two corrections in the appendix: the error term of the hyperbola sum (Appendix A.2) and the bound for the small variables in Case (ii) of Appendix A.5; theorems and constants unchanged |
-| 4.0.0 | the deep strips through Maynard's second theorem: certified c₁ > 0.6931, Monte Carlo c₁ ≈ 0.7015 (Section 7, Appendix A.11, final inequality in Lean) |
-| 3.1.0 | the certified bound c₁ > 0.67916 (Appendix A.8, final inequality in Lean) |
-| 3.0.0 | Theorem A with the centre and Maynard's strips: c₁ = 0.6792, at least 0.66571 in closed form |
-| 2.0.0 | the exceptional-set paper with c₀ = 0.6607886973 from the three corners |
-| 1.0.0 | the sieve-sum paper |
+Each run prints the records, the histogram of m(n) and a line `RANGE lo hi primes=... maxm=... at ... verify_fail=0`.
 
 ## License
 
-MIT, see `LICENSE`.
+See [LICENSE](LICENSE).
